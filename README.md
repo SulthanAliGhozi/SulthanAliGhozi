@@ -1,8 +1,9 @@
 # Hi there, I'm Sulthan Ali Ghozi 👋 
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/)
-[![Email Badge](https://img.shields.io/badge/Email-s.a.ghozi%40gmail.com-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.a.ghozi@gmail.com)
-[![GitHub Streak](https://img.shields.io/badge/GitHub-SulthanAliGhozi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SulthanAliGhozi)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-sulthan--ali--ghozi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395)
+[![Instagram Badge](https://img.shields.io/badge/Instagram-%40slthn__ali__g-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/slthn_ali_g)
+[![Email Badge](https://img.shields.io/badge/Email-s.a.ghozi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.a.ghozi@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-SulthanAliGhozi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SulthanAliGhozi)
 
 ---
 
@@ -44,6 +45,13 @@
 - **Masalah:** Fragmentasi operasional antara promosi layanan publik, manajemen prospek client (CRM), hingga penagihan dan pengiriman proyek yang sering berjalan di aplikasi terpisah.
 - **Solusi:** Platform operasi terpadu satu pintu (*all-in-one system*) yang menggabungkan portal publik, dashboard manajemen staff/owner, pelacakan proyek real-time, dan portal interaksi klien terproteksi otentikasi ketat.
 - **Teknologi:** Next.js (App Router, Server Components), TypeScript, Tailwind CSS, MySQL, Server-Side Role Guards.
+
+---
+
+### 📫 Connect With Me
+- 💼 **LinkedIn:** [Sulthan Ali Ghozi](https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395)
+- 📸 **Instagram:** [@slthn_ali_g](https://www.instagram.com/slthn_ali_g)
+- 📧 **Email:** [s.a.ghozi@gmail.com](mailto:s.a.ghozi@gmail.com)
 
 ---
 
