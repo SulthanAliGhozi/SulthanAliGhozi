@@ -1,9 +1,19 @@
-# Hi there, I'm Sulthan Ali Ghozi 👋 
+<div align="center">
+  <img src="./assets/banner.png" alt="Sulthan Ali Ghozi Banner" width="100%" style="border-radius: 10px;" />
+</div>
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-sulthan--ali--ghozi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395)
-[![Instagram Badge](https://img.shields.io/badge/Instagram-%40slthn__ali__g-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/slthn_ali_g)
-[![Email Badge](https://img.shields.io/badge/Email-s.a.ghozi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.a.ghozi@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-SulthanAliGhozi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SulthanAliGhozi)
+<div align="center">
+  <a href="https://github.com/SulthanAliGhozi">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=50&lines=Hi%2C+I'm+Sulthan+Ali+Ghozi+%F0%9F%91%8B;Fullstack+Software+Engineer;Building+Scalable+Web+Systems;Laravel+%7C+Next.js+%7C+TypeScript;Telkom+University+Student" alt="Typing SVG" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395"><img src="https://img.shields.io/badge/LinkedIn-sulthan--ali--ghozi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/slthn_ali_g"><img src="https://img.shields.io/badge/Instagram-%40slthn__ali__g-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:s.a.ghozi@gmail.com"><img src="https://img.shields.io/badge/Email-s.a.ghozi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SulthanAliGhozi&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
 ---
 
