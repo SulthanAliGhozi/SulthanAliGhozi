@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="Sulthan Ali Ghozi Banner" width="100%" style="border-radius: 10px;" />
+  <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/banner_v2.png" alt="Sulthan Ali Ghozi Banner" width="100%" style="border-radius: 10px;" />
 </div>
 
 <div align="center">
