@@ -12,7 +12,7 @@
   <a href="https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395"><img src="https://img.shields.io/badge/LinkedIn-sulthan--ali--ghozi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/slthn_ali_g"><img src="https://img.shields.io/badge/Instagram-%40slthn__ali__g-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:s.a.ghozi@gmail.com"><img src="https://img.shields.io/badge/Email-s.a.ghozi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SulthanAliGhozi&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=SulthanAliGhozi&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS&base=1420" alt="Profile Views" />
 </p>
 
 ---
