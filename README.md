@@ -1,19 +1,60 @@
-# [Global: HTML5 website template](http://buckymaler.com/global)
+# Hi there, I'm Sulthan Ali Ghozi 👋 
 
-### [Featured on Freebiesbug](http://freebiesbug.com/psd-freebies/global-futuristic-one-page-portfolio-psd-html/)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/)
+[![Email Badge](https://img.shields.io/badge/Email-s.a.ghozi%40gmail.com-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.a.ghozi@gmail.com)
+[![GitHub Streak](https://img.shields.io/badge/GitHub-SulthanAliGhozi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SulthanAliGhozi)
 
-Global is a modern and sleek website template crafted for professionals in the creative industry. Global can serve as a single page portfolio or be easily modified to serve as the perfect beginning for a hip creative agency.
+---
 
-The original PSD is included and was provided by [Sergey Melnik](https://www.behance.net/SergeyMelnik).
+### 🚀 About Me
+- 🎓 **Education:** Software Engineering Student at **Telkom University** (D3 Rekayasa Perangkat Lunak Aplikasi).
+- 💻 **Domain Focus:** Fullstack Software Engineering, Web Architecture, and RESTful API Design.
+- 🎯 **Career Goal:** Aspiring to become a **Senior Fullstack Developer**, architecting resilient and high-impact digital systems.
+- ⚡ **Current Focus:** Deepening knowledge in Clean Architecture, modern web frameworks, database optimization, and scalable backend services.
 
-This project was developed with HTML5, Sass, jQuery, and Hammer.js.
+---
 
-Performance basics are covered: assets are minified into single CSS and JS files, and the images are optimized.
+### 🛠️ Tech Stack & Skills
 
-[LIVE PREVIEW](http://buckymaler.com/global)
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white) |
+| **Backend** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Database & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **Tools & Architecture** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logoColor=white) ![OOP](https://img.shields.io/badge/OOP-Clean_Code-success?style=flat-square) |
 
-## Misc:
+---
 
-* Follow Bucky: [Twitter](https://twitter.com/BuckyMaler), [GitHub](https://github.com/BuckyMaler)
-* Follow Sergey: [Dribbble](https://dribbble.com/sergeymelnik), [Bēhance](https://www.behance.net/SergeyMelnik)
-"# SulthanAliGhozi" 
+### 🌟 Featured Repositories (Studi Kasus Unggulan)
+
+#### 1. [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel)
+> **Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern**
+- **Masalah:** Kompleksitas pengelolaan keuangan bersama, pembagian tagihan listrik/utilitas yang tidak transparan, dan rumitnya penyelesaian utang-piutang antar penghuni kontrakan.
+- **Solusi:** Aplikasi web cerdas berbasis MVC dengan modul dynamic QRIS (EMVCo generator), algoritma penyederhanaan utang (*Greedy Net Balance Engine*), jadwal rotasi belanja otomatis (*Fair Duty Rotation*), pemantauan token listrik, serta integrasi peta hunian (Leaflet Maps).
+- **Teknologi:** Laravel, PostgreSQL / SQLite, Tailwind CSS, Alpine.js, Dynamic QRIS Engine.
+
+#### 2. [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In)
+> **Sistem Informasi Pengecekan & Perhitungan Pajak Kendaraan Terpadu**
+- **Masalah:** Ketidaksesuaian perhitungan pajak kendaraan bermotor akibat kompleksitas regulasi tarif daerah (UU HKPD & Opsen PKB), denda progresif, dan proses verifikasi berkas legalitas yang masih konvensional.
+- **Solusi:** Platform kalkulator dan verifikasi berkas pajak kendaraan bermotor yang mengimplementasikan arsitektur berorientasi objek (OOP), *role-based access control* (RBAC), penyimpanan dokumen privat, serta penerbitan bukti lunas e-TBPKP format PDF.
+- **Teknologi:** Laravel (PHP 8.3+), OOP Architecture, RESTful API Gateway, SQLite/MySQL, DomPDF.
+
+#### 3. [LOGIKAin](https://github.com/SulthanAliGhozi/LOGIKAin)
+> **Enterprise Operations Platform (CMS, CRM, Project Delivery & Client Portal)**
+- **Masalah:** Fragmentasi operasional antara promosi layanan publik, manajemen prospek client (CRM), hingga penagihan dan pengiriman proyek yang sering berjalan di aplikasi terpisah.
+- **Solusi:** Platform operasi terpadu satu pintu (*all-in-one system*) yang menggabungkan portal publik, dashboard manajemen staff/owner, pelacakan proyek real-time, dan portal interaksi klien terproteksi otentikasi ketat.
+- **Teknologi:** Next.js (App Router, Server Components), TypeScript, Tailwind CSS, MySQL, Server-Side Role Guards.
+
+---
+
+### 📊 GitHub Activity
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SulthanAliGhozi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sulthan Ali Ghozi's GitHub stats" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SulthanAliGhozi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150"/>
+</div>
+
+---
+
+<p align="center">
+  <i>"Transforming complex real-world logic into clean, scalable software."</i>
+</p>
