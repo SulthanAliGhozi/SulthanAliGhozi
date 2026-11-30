@@ -55,10 +55,14 @@
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Activity & Statistics
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SulthanAliGhozi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sulthan Ali Ghozi's GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SulthanAliGhozi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=SulthanAliGhozi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" alt="Sulthan Ali Ghozi's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SulthanAliGhozi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+</div>
+<br/>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=SulthanAliGhozi&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" height="165"/>
 </div>
 
 ---
