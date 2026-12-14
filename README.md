@@ -58,6 +58,24 @@
 
 ---
 
+### 🕒 Latest Updated Repositories
+
+<!--START_SECTION:recent_repos-->
+| Repository | Description | Language | Stars | Last Push |
+| :--- | :--- | :--- | :---: | :---: |
+| [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern | `PHP` | ⭐ 0 | — |
+| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan & Perhitungan Pajak Kendaraan Terpadu | `PHP` | ⭐ 0 | — |
+| [LOGIKAin](https://github.com/SulthanAliGhozi/LOGIKAin) | Enterprise Operations Platform (CMS, CRM, Project Delivery & Client Portal) | `TypeScript` | ⭐ 0 | — |
+<!--END_SECTION:recent_repos-->
+
+### ⚡ Recent GitHub Activity
+
+<!--START_SECTION:recent_activity-->
+- 🚀 Actively developing & maintaining fullstack Laravel & Next.js systems.
+<!--END_SECTION:recent_activity-->
+
+---
+
 ### 📫 Connect With Me
 - 💼 **LinkedIn:** [Sulthan Ali Ghozi](https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395)
 - 📸 **Instagram:** [@slthn_ali_g](https://www.instagram.com/slthn_ali_g)
@@ -74,9 +92,24 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=SulthanAliGhozi&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak Stats" height="165"/>
 </div>
+<br/>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SulthanAliGhozi&theme=tokyo-night&hide_border=true&area=true" alt="Sulthan Ali Ghozi's Contribution Activity Graph" width="95%" />
+</div>
+<br/>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
 
 ---
 
 <p align="center">
-  <i>"Transforming complex real-world logic into clean, scalable software."</i>
+  <i>"Transforming complex real-world logic into clean, scalable software."</i><br/>
+  <!--START_SECTION:last_updated-->
+_Last synced automatically on **14 Dec 2026, 14:47 WIB**_
+<!--END_SECTION:last_updated-->
 </p>

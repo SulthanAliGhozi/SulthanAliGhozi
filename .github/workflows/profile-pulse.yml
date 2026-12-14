@@ -1,0 +1,48 @@
+name: Daily Profile Sync & Streak Pulse
+
+# Workflow ini berjalan otomatis setiap hari untuk:
+# 1. Memperbarui daftar repositori terbaru & aktivitas terkini di README.md
+# 2. Mencatat pulse harian di activity-log.md dengan author email akun Anda
+#    agar kontribusi harian tetap tercatat di grafik GitHub.
+# Anda bisa mengubah jadwal cron atau menonaktifkan workflow ini kapan saja dari tab Actions.
+
+on:
+  schedule:
+    # Runs daily at 07:00 WIB (00:00 UTC)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update README sections and daily activity log
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/update_profile.py
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "SulthanAliGhozi"
+          git config user.email "s.a.ghozi@gmail.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add README.md activity-log.md
+            git commit -m "chore(profile): sync activity & daily pulse ($(TZ='Asia/Jakarta' date '+%Y-%m-%d'))"
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi
