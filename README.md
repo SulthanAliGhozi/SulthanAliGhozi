@@ -63,15 +63,23 @@
 <!--START_SECTION:recent_repos-->
 | Repository | Description | Language | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
-| [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern | `PHP` | ⭐ 0 | — |
-| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan & Perhitungan Pajak Kendaraan Terpadu | `PHP` | ⭐ 0 | — |
-| [LOGIKAin](https://github.com/SulthanAliGhozi/LOGIKAin) | Enterprise Operations Platform (CMS, CRM, Project Delivery & Client Portal) | `TypeScript` | ⭐ 0 | — |
+| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | ⭐ 0 | 2026-12-15 |
+| [alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) | Live Demo Website UMKM Resto & Cafe by Ali Tech | `HTML` | ⭐ 0 | 2026-11-27 |
+| [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern (Laravel 13,... | `PHP` | ⭐ 0 | 2026-11-26 |
+| [java-pbo-quiz](https://github.com/SulthanAliGhozi/java-pbo-quiz) | Active software engineering project | `JavaScript` | ⭐ 0 | 2026-11-21 |
+| [KontrakanKu](https://github.com/SulthanAliGhozi/KontrakanKu) | Active software engineering project | `TypeScript` | ⭐ 0 | 2026-10-21 |
+| [LOGIKAin](https://github.com/SulthanAliGhozi/LOGIKAin) | Platform Digital Operasional Lengkap (CMS, CRM, Project Delivery & Clien... | `TypeScript` | ⭐ 0 | 2026-08-26 |
 <!--END_SECTION:recent_repos-->
 
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:recent_activity-->
-- 🚀 Actively developing & maintaining fullstack Laravel & Next.js systems.
+- 🚀 Pushed **1** commit(s) to [SulthanAliGhozi/Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) `2026-12-14`
+- 🚀 Pushed **1** commit(s) to [SulthanAliGhozi/SulthanAliGhozi](https://github.com/SulthanAliGhozi/SulthanAliGhozi) `2026-11-30`
+- 🚀 Pushed **1** commit(s) to [SulthanAliGhozi/SulthanAliGhozi](https://github.com/SulthanAliGhozi/SulthanAliGhozi) `2026-11-30`
+- 🚀 Pushed **1** commit(s) to [SulthanAliGhozi/SulthanAliGhozi](https://github.com/SulthanAliGhozi/SulthanAliGhozi) `2026-11-30`
+- 🚀 Pushed **1** commit(s) to [SulthanAliGhozi/SulthanAliGhozi](https://github.com/SulthanAliGhozi/SulthanAliGhozi) `2026-11-30`
+- 🚀 Pushed **1** commit(s) to [SulthanAliGhozi/alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) `2026-11-27`
 <!--END_SECTION:recent_activity-->
 
 ---
@@ -110,6 +118,6 @@
 <p align="center">
   <i>"Transforming complex real-world logic into clean, scalable software."</i><br/>
   <!--START_SECTION:last_updated-->
-_Last synced automatically on **14 Dec 2026, 14:47 WIB**_
+_Last synced automatically on **16 Dec 2026, 01:21 WIB**_
 <!--END_SECTION:last_updated-->
 </p>
