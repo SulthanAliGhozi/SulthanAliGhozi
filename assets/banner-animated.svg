@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Sulthan Ali Ghozi — Fullstack Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0d1323"/>
+      <stop offset="100%" stop-color="#0a0e1a"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="35%" stop-color="#70a5fd"/>
+      <stop offset="65%" stop-color="#bf91f3"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0; 0 0; -0.5 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#2f3b54" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#1e293b" stroke-width="0.9" stroke-opacity="0.45"/>
+    </pattern>
+
+    <clipPath id="roundClip">
+      <rect x="0" y="0" width="1200" height="340" rx="14"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Ubuntu, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+
+      .floatCard {
+        animation: floatY 6s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+
+      .spinSlow {
+        animation: spin 26s linear infinite;
+        transform-origin: 120px 280px;
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      .spinRev {
+        animation: spinRev 18s linear infinite;
+        transform-origin: 1090px 60px;
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+
+      .pulseDot {
+        animation: pulse 2.2s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+
+      .breatheL {
+        animation: breathe 8s ease-in-out infinite;
+      }
+      .breatheR {
+        animation: breathe 10s ease-in-out infinite reverse;
+      }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+
+      .cursor {
+        animation: blink 1.05s step-end infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      .scan {
+        animation: scanMove 6.5s ease-in-out infinite;
+      }
+      @keyframes scanMove {
+        0% { transform: translateX(-380px); }
+        55% { transform: translateX(1320px); }
+        100% { transform: translateX(1320px); }
+      }
+
+      .p1 { animation: twinkle 3.6s ease-in-out infinite; }
+      .p2 { animation: twinkle 4.8s ease-in-out 1.1s infinite; }
+      .p3 { animation: twinkle 4.1s ease-in-out 2.0s infinite; }
+      .p4 { animation: twinkle 5.2s ease-in-out 0.6s infinite; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <!-- Base & Grid -->
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+
+    <!-- Ambient glowing orbs -->
+    <circle class="breatheL" cx="240" cy="145" r="260" fill="url(#glowLeft)"/>
+    <circle class="breatheR" cx="930" cy="185" r="270" fill="url(#glowRight)"/>
+
+    <!-- Subtle light sweep -->
+    <rect class="scan" x="0" y="0" width="240" height="340" fill="url(#sweep)" transform="skewX(-18)"/>
+
+    <!-- Orbiting tech rings -->
+    <g class="spinSlow" opacity="0.55">
+      <circle cx="120" cy="280" r="108" fill="none" stroke="#334155" stroke-width="1.3" stroke-dasharray="5 7"/>
+      <circle cx="228" cy="280" r="4" fill="#38bdf8"/>
+    </g>
+    <g class="spinRev" opacity="0.45">
+      <circle cx="1090" cy="60" r="82" fill="none" stroke="#475569" stroke-width="1.1" stroke-dasharray="3 8"/>
+      <circle cx="1008" cy="60" r="3" fill="#bf91f3"/>
+    </g>
+
+    <!-- Tiny ambient particles -->
+    <circle class="p1" cx="468" cy="64" r="2" fill="#38bdf8"/>
+    <circle class="p2" cx="628" cy="282" r="2.2" fill="#bf91f3"/>
+    <circle class="p3" cx="152" cy="86" r="1.8" fill="#38bdae"/>
+    <circle class="p4" cx="696" cy="96" r="1.6" fill="#70a5fd"/>
+    <circle class="p2" cx="556" cy="48" r="1.5" fill="#c4b5fd"/>
+    <circle class="p1" cx="310" cy="296" r="1.8" fill="#70a5fd"/>
+
+    <!-- LEFT SECTION: Hero -->
+    <g transform="translate(88, 72)">
+      <!-- Role Pill -->
+      <rect x="0" y="0" width="286" height="28" rx="14" fill="#0f2538" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <circle class="pulseDot" cx="17" cy="14" r="3.8" fill="#38bdf8"/>
+      <text class="sans" x="29" y="18.2" fill="#7dd3fc" font-size="11.2" font-weight="600" letter-spacing="1.2">FULLSTACK SOFTWARE ENGINEER</text>
+
+      <!-- Name -->
+      <text class="sans" x="0" y="88" font-size="54" font-weight="800" letter-spacing="-0.8">
+        <tspan fill="#f8fafc">Sulthan </tspan>
+        <tspan fill="url(#nameGrad)">Ali Ghozi</tspan>
+      </text>
+
+      <!-- Subtitle -->
+      <text class="sans" x="2" y="122" fill="#94a3b8" font-size="16.5" font-weight="400">
+        Architecting robust web applications &amp; scalable cloud-ready systems.
+      </text>
+
+      <!-- Tech Pills Row 1 -->
+      <g transform="translate(0, 148)">
+        <rect x="0" y="0" width="136" height="32" rx="7" fill="#131c2e" stroke="#2c3a52" stroke-width="1"/>
+        <circle cx="15" cy="16" r="3.2" fill="#ff2d20"/>
+        <text class="sans" x="26" y="20.5" fill="#e2e8f0" font-size="12.5" font-weight="500">Laravel · PHP</text>
+
+        <rect x="148" y="0" width="144" height="32" rx="7" fill="#131c2e" stroke="#2c3a52" stroke-width="1"/>
+        <circle cx="163" cy="16" r="3.2" fill="#38bdf8"/>
+        <text class="sans" x="174" y="20.5" fill="#e2e8f0" font-size="12.5" font-weight="500">Next.js · React</text>
+
+        <rect x="304" y="0" width="166" height="32" rx="7" fill="#131c2e" stroke="#2c3a52" stroke-width="1"/>
+        <circle cx="319" cy="16" r="3.2" fill="#70a5fd"/>
+        <text class="sans" x="330" y="20.5" fill="#e2e8f0" font-size="12.5" font-weight="500">TypeScript · Node.js</text>
+      </g>
+
+      <!-- Tech Pills Row 2 -->
+      <g transform="translate(0, 190)">
+        <rect x="0" y="0" width="186" height="32" rx="7" fill="#131c2e" stroke="#2c3a52" stroke-width="1"/>
+        <circle cx="15" cy="16" r="3.2" fill="#38bdae"/>
+        <text class="sans" x="26" y="20.5" fill="#e2e8f0" font-size="12.5" font-weight="500">PostgreSQL · Supabase</text>
+
+        <rect x="198" y="0" width="176" height="32" rx="7" fill="#131c2e" stroke="#2c3a52" stroke-width="1"/>
+        <circle cx="213" cy="16" r="3.2" fill="#bf91f3"/>
+        <text class="sans" x="224" y="20.5" fill="#e2e8f0" font-size="12.5" font-weight="500">REST API · CI/CD</text>
+      </g>
+    </g>
+
+    <!-- RIGHT SECTION: Floating Code Card -->
+    <g class="floatCard">
+      <g transform="translate(718, 40)">
+        <!-- Card Shadow -->
+        <rect x="4" y="8" width="406" height="260" rx="14" fill="#020617" opacity="0.65"/>
+        <!-- Card Body -->
+        <rect x="0" y="0" width="406" height="260" rx="14" fill="#111827" fill-opacity="0.94" stroke="url(#cardBorder)" stroke-width="1.3"/>
+        <!-- Top Bar -->
+        <line x1="0" y1="36" x2="406" y2="36" stroke="#1f2937" stroke-width="1"/>
+        <circle cx="20" cy="18" r="5" fill="#ff5f56"/>
+        <circle cx="37" cy="18" r="5" fill="#ffbd2e"/>
+        <circle cx="54" cy="18" r="5" fill="#27c93f"/>
+        <text class="mono" x="388" y="22" text-anchor="end" fill="#64748b" font-size="11.5">developer.ts</text>
+
+        <!-- Code -->
+        <g class="mono" font-size="12.2" transform="translate(22, 60)" xml:space="preserve">
+          <text x="0" y="0"><tspan fill="#f472b6">const</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#38bdf8">developer</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#e3b341">Engineer</tspan><tspan fill="#e2e8f0"> = {</tspan></text>
+          <text x="16" y="21"><tspan fill="#94a3b8">name:   </tspan><tspan fill="#4ade80">"Sulthan Ali Ghozi"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+          <text x="16" y="42"><tspan fill="#94a3b8">role:   </tspan><tspan fill="#4ade80">"Fullstack Web Artisan"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+          <text x="16" y="63"><tspan fill="#94a3b8">campus: </tspan><tspan fill="#4ade80">"Telkom University"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+          <text x="16" y="84"><tspan fill="#94a3b8">stack:  [</tspan><tspan fill="#70a5fd">"Laravel"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#70a5fd">"Next.js"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#70a5fd">"TS"</tspan><tspan fill="#94a3b8">],</tspan></text>
+          <text x="16" y="105"><tspan fill="#94a3b8">focus:  </tspan><tspan fill="#4ade80">"Clean &amp; Scalable Systems"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+          <text x="16" y="126"><tspan fill="#94a3b8">hire:   </tspan><tspan fill="#bf91f3">true</tspan></text>
+          <text x="0" y="147" fill="#e2e8f0">};<tspan class="cursor" fill="#38bdf8"> ▌</tspan></text>
+        </g>
+
+        <!-- Footer Bar -->
+        <line x1="0" y1="222" x2="406" y2="222" stroke="#1f2937" stroke-width="1"/>
+        <text class="mono" x="20" y="245" fill="#94a3b8" font-size="11">⚡ github.com/SulthanAliGhozi</text>
+        <circle class="pulseDot" cx="276" cy="241" r="3.4" fill="#22c55e"/>
+        <text class="sans" x="286" y="245" fill="#4ade80" font-size="11" font-weight="600">Ready to Build</text>
+      </g>
+    </g>
+
+    <!-- Outer subtle border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="13.5" fill="none" stroke="#28354d" stroke-width="1.5"/>
+  </g>
+</svg>
