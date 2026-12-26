@@ -40,22 +40,22 @@
 ### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/folder.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Featured Repositories
 
 #### 1. [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel)
-> **Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern**
-- **Masalah:** Kompleksitas pengelolaan keuangan bersama, pembagian tagihan listrik/utilitas yang tidak transparan, dan rumitnya penyelesaian utang-piutang antar penghuni kontrakan.
-- **Solusi:** Aplikasi web cerdas berbasis MVC dengan modul dynamic QRIS (EMVCo generator), algoritma penyederhanaan utang (*Greedy Net Balance Engine*), jadwal rotasi belanja otomatis (*Fair Duty Rotation*), pemantauan token listrik, serta integrasi peta hunian (Leaflet Maps).
-- **Teknologi:** Laravel, PostgreSQL / SQLite, Tailwind CSS, Alpine.js, Dynamic QRIS Engine.
+> **Shared-Living & Financial Management System**
+- **Problem:** Unclear utility bill splits, fragmented household bookkeeping, and complex debt settlement among shared-house tenants.
+- **Solution:** MVC web platform featuring a dynamic QRIS (EMVCo) generator, greedy net-balance debt simplification, automated fair duty rotation, electricity token monitoring, and Leaflet Maps integration.
+- **Stack:** Laravel, PostgreSQL / SQLite, Tailwind CSS, Alpine.js, Dynamic QRIS Engine.
 
 #### 2. [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In)
-> **Sistem Informasi Pengecekan & Perhitungan Pajak Kendaraan Terpadu**
-- **Masalah:** Ketidaksesuaian perhitungan pajak kendaraan bermotor akibat kompleksitas regulasi tarif daerah (UU HKPD & Opsen PKB), denda progresif, dan proses verifikasi berkas legalitas yang masih konvensional.
-- **Solusi:** Platform kalkulator dan verifikasi berkas pajak kendaraan bermotor yang mengimplementasikan arsitektur berorientasi objek (OOP), *role-based access control* (RBAC), penyimpanan dokumen privat, serta penerbitan bukti lunas e-TBPKP format PDF.
-- **Teknologi:** Laravel (PHP 8.3+), OOP Architecture, RESTful API Gateway, SQLite/MySQL, DomPDF.
+> **Integrated Vehicle Tax Calculator & Document Verification Platform**
+- **Problem:** Error-prone motor vehicle tax calculations due to regional tariff rules (UU HKPD & Opsen PKB), progressive penalties, and manual document verification.
+- **Solution:** OOP-based Laravel platform implementing role-based access control (RBAC), private document storage, RESTful tax reference API integration, and PDF e-TBPKP receipt generation.
+- **Stack:** Laravel (PHP 8.3+), OOP Architecture, RESTful API Gateway, SQLite / MySQL, DomPDF.
 
-#### 3. [LOGIKAin](https://github.com/SulthanAliGhozi/LOGIKAin)
-> **Enterprise Operations Platform (CMS, CRM, Project Delivery & Client Portal)**
-- **Masalah:** Fragmentasi operasional antara promosi layanan publik, manajemen prospek client (CRM), hingga penagihan dan pengiriman proyek yang sering berjalan di aplikasi terpisah.
-- **Solusi:** Platform operasi terpadu satu pintu (*all-in-one system*) yang menggabungkan portal publik, dashboard manajemen staff/owner, pelacakan proyek real-time, dan portal interaksi klien terproteksi otentikasi ketat.
-- **Teknologi:** Next.js (App Router, Server Components), TypeScript, Tailwind CSS, MySQL, Server-Side Role Guards.
+#### 3. [LOGIKAin](https://github.com/SulthanAliGhozi/LOGIKAin) &nbsp;&middot;&nbsp; [Live Demo](https://logikain.vercel.app)
+> **All-in-One Enterprise Operations Platform (CMS, CRM, Project Delivery & Client Portal)**
+- **Problem:** Operational fragmentation across public service sites, client lead management (CRM), billing, and project delivery spread across disconnected tools.
+- **Solution:** Unified platform combining a public portal, staff/owner dashboard, real-time project tracking, and role-guarded client portal inside a single Next.js application.
+- **Stack:** Next.js (App Router, Server Components), TypeScript, Tailwind CSS, MySQL, Server-Side Role Guards.
 
 ---
 
@@ -103,16 +103,20 @@
 </div>
 <br/>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/activity-graph.svg" alt="Sulthan Ali Ghozi's Contribution Activity Graph" width="95%" />
-</div>
-<br/>
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
+<br/>
+<details>
+  <summary><strong>View 31-day contribution activity graph</strong></summary>
+  <br/>
+  <div align="center">
+    <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/activity-graph.svg" alt="Sulthan Ali Ghozi's Contribution Activity Graph" width="95%" />
+  </div>
+</details>
 
 ---
 
