@@ -4,39 +4,40 @@
 
 <div align="center">
   <a href="https://github.com/SulthanAliGhozi">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=50&lines=Hi%2C+I'm+Sulthan+Ali+Ghozi+%F0%9F%91%8B;Fullstack+Software+Engineer;Building+Scalable+Web+Systems;Laravel+%7C+Next.js+%7C+TypeScript;Telkom+University+Student" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&height=44&lines=Hi%2C+I'm+Sulthan+Ali+Ghozi;Fullstack+Software+Engineer;Building+Scalable+Web+Systems;Laravel+%7C+Next.js+%7C+TypeScript;Telkom+University+Student" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395"><img src="https://img.shields.io/badge/LinkedIn-sulthan--ali--ghozi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/slthn_ali_g"><img src="https://img.shields.io/badge/Instagram-%40slthn__ali__g-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:s.a.ghozi@gmail.com"><img src="https://img.shields.io/badge/Email-s.a.ghozi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SulthanAliGhozi&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS&base=1420" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395"><img src="https://img.shields.io/badge/LinkedIn-sulthan--ali--ghozi-1a1b27?style=for-the-badge&logo=linkedin&logoColor=70a5fd&labelColor=13141f" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/slthn_ali_g"><img src="https://img.shields.io/badge/Instagram-%40slthn__ali__g-1a1b27?style=for-the-badge&logo=instagram&logoColor=bf91f3&labelColor=13141f" alt="Instagram" /></a>
+  <a href="mailto:s.a.ghozi@gmail.com"><img src="https://img.shields.io/badge/Email-s.a.ghozi%40gmail.com-1a1b27?style=for-the-badge&logo=gmail&logoColor=38bdae&labelColor=13141f" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SulthanAliGhozi&color=70a5fd&style=for-the-badge&label=VIEWS&labelColor=13141f&base=1420" alt="Profile Views" />
 </p>
 
 ---
 
-### 🚀 About Me
-- 🎓 **Education:** Software Engineering Student at **Telkom University** (D3 Rekayasa Perangkat Lunak Aplikasi).
-- 💻 **Domain Focus:** Fullstack Software Engineering, Web Architecture, and RESTful API Design.
-- 🎯 **Career Goal:** Aspiring to become a **Senior Fullstack Developer**, architecting resilient and high-impact digital systems.
-- ⚡ **Current Focus:** Deepening knowledge in Clean Architecture, modern web frameworks, database optimization, and scalable backend services.
+### About Me
+- **Education:** Software Engineering Student at **Telkom University** (D3 Rekayasa Perangkat Lunak Aplikasi).
+- **Domain Focus:** Fullstack Software Engineering, Web Architecture, and RESTful API Design.
+- **Career Goal:** Aspiring to become a **Senior Fullstack Developer**, architecting resilient and high-impact digital systems.
+- **Current Focus:** Deepening knowledge in Clean Architecture, modern web frameworks, database optimization, and scalable backend services.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### Tech Stack
 
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white) |
-| **Backend** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Database & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
-| **Tools & Architecture** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logoColor=white) ![OOP](https://img.shields.io/badge/OOP-Clean_Code-success?style=flat-square) |
+<div align="center">
+  <p><strong>Frontend &amp; Backend</strong></p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,laravel,php,nodejs,java,python&theme=dark&perline=10" alt="Frontend and Backend Stack" />
+  <br/><br/>
+  <p><strong>Database, DevOps &amp; Tools</strong></p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,git,github,docker,vscode&theme=dark&perline=8" alt="Database, DevOps, and Tools" />
+</div>
 
 ---
 
-### 🌟 Featured Repositories (Studi Kasus Unggulan)
+### Featured Repositories
 
 #### 1. [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel)
 > **Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern**
@@ -58,40 +59,40 @@
 
 ---
 
-### 🕒 Latest Updated Repositories
+### Latest Updated Repositories
 
 <!--START_SECTION:recent_repos-->
 | Repository | Description | Language | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
-| [LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) | Active software engineering project | `PHP` | ⭐ 0 | 2026-12-26 |
-| [Asessment3-KPL](https://github.com/SulthanAliGhozi/Asessment3-KPL) | Active software engineering project | `PHP` | ⭐ 0 | 2026-12-25 |
-| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | ⭐ 0 | 2026-12-15 |
-| [alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) | Live Demo Website UMKM Resto & Cafe by Ali Tech | `HTML` | ⭐ 0 | 2026-11-27 |
-| [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern (Laravel 13,... | `PHP` | ⭐ 0 | 2026-11-26 |
-| [java-pbo-quiz](https://github.com/SulthanAliGhozi/java-pbo-quiz) | Active software engineering project | `JavaScript` | ⭐ 0 | 2026-11-21 |
+| [LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) | Active software engineering project | `PHP` | 0 | 2026-12-26 |
+| [Asessment3-KPL](https://github.com/SulthanAliGhozi/Asessment3-KPL) | Active software engineering project | `PHP` | 0 | 2026-12-25 |
+| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | 0 | 2026-12-15 |
+| [alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) | Live Demo Website UMKM Resto & Cafe by Ali Tech | `HTML` | 0 | 2026-11-27 |
+| [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern (Laravel 13,... | `PHP` | 0 | 2026-11-26 |
+| [java-pbo-quiz](https://github.com/SulthanAliGhozi/java-pbo-quiz) | Active software engineering project | `JavaScript` | 0 | 2026-11-21 |
 <!--END_SECTION:recent_repos-->
 
-### ⚡ Recent GitHub Activity
+### Recent GitHub Activity
 
 <!--START_SECTION:recent_activity-->
-- 🔀 Merged PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
-- 🔀 Opened PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
-- 🌱 Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
-- 🌱 Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
-- 🌱 Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
-- 🚀 Pushed **1** commit(s) to [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
+- `PR` Merged PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
+- `PR` Opened PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
+- `NEW` Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
+- `NEW` Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
+- `NEW` Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
+- `PUSH` Pushed **1** commit(s) to [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
 <!--END_SECTION:recent_activity-->
 
 ---
 
-### 📫 Connect With Me
-- 💼 **LinkedIn:** [Sulthan Ali Ghozi](https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395)
-- 📸 **Instagram:** [@slthn_ali_g](https://www.instagram.com/slthn_ali_g)
-- 📧 **Email:** [s.a.ghozi@gmail.com](mailto:s.a.ghozi@gmail.com)
+### Connect With Me
+- **LinkedIn:** [Sulthan Ali Ghozi](https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395)
+- **Instagram:** [@slthn_ali_g](https://www.instagram.com/slthn_ali_g)
+- **Email:** [s.a.ghozi@gmail.com](mailto:s.a.ghozi@gmail.com)
 
 ---
 
-### 📊 GitHub Activity & Statistics
+### GitHub Activity & Statistics
 <div align="center">
   <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/metrics.svg" alt="Sulthan Ali Ghozi's GitHub Metrics & 3D Isometric Calendar" width="95%" />
 </div>

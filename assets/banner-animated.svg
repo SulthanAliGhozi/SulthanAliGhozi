@@ -228,7 +228,8 @@
 
         <!-- Footer Bar -->
         <line x1="0" y1="222" x2="406" y2="222" stroke="#1f2937" stroke-width="1"/>
-        <text class="mono" x="20" y="245" fill="#94a3b8" font-size="11">⚡ github.com/SulthanAliGhozi</text>
+        <path d="M24 234 L19 242 L23.5 242 L22 248 L27 240 L22.5 240 Z" fill="#70a5fd"/>
+        <text class="mono" x="34" y="245" fill="#94a3b8" font-size="11">github.com/SulthanAliGhozi</text>
         <circle class="pulseDot" cx="276" cy="241" r="3.4" fill="#22c55e"/>
         <text class="sans" x="286" y="245" fill="#4ade80" font-size="11" font-weight="600">Ready to Build</text>
       </g>
