@@ -64,12 +64,12 @@
 <!--START_SECTION:recent_repos-->
 | Repository | Description | Language | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
-| [LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) | Active software engineering project | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-26 |
-| [Asessment3-KPL](https://github.com/SulthanAliGhozi/Asessment3-KPL) | Active software engineering project | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-25 |
+| [LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) | Campus facility helpdesk & repair tracking web app (Laravel, Filament, A... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-26 |
+| [Asessment3-KPL](https://github.com/SulthanAliGhozi/Asessment3-KPL) | Web application security simulation (Red Team vs Blue Team) with PHP, SQ... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-25 |
 | [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-15 |
 | [alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) | Live Demo Website UMKM Resto & Cafe by Ali Tech | `HTML` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-27 |
 | [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern (Laravel 13,... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-26 |
-| [java-pbo-quiz](https://github.com/SulthanAliGhozi/java-pbo-quiz) | Active software engineering project | `JavaScript` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-21 |
+| [java-pbo-quiz](https://github.com/SulthanAliGhozi/java-pbo-quiz) | Interactive Java OOP quiz web app featuring 45 comprehensive questions, ... | `JavaScript` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-21 |
 <!--END_SECTION:recent_repos-->
 
 ### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/activity.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Recent GitHub Activity
@@ -123,6 +123,6 @@
 <p align="center">
   <i>"Transforming complex real-world logic into clean, scalable software."</i><br/>
   <!--START_SECTION:last_updated-->
-<sub><em>Last synced automatically on <strong>27 Dec 2026, 00:56 WIB</strong></em></sub>
+<sub><em>Last synced automatically on <strong>27 Dec 2026, 01:14 WIB</strong></em></sub>
 <!--END_SECTION:last_updated-->
 </p>
