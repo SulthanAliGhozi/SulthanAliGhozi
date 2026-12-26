@@ -58,9 +58,9 @@
 - **Stack:** Next.js (App Router, Server Components), TypeScript, Tailwind CSS, MySQL, Server-Side Role Guards.
 
 #### 4. [SIMDIRA](https://github.com/SulthanAliGhozi/SIMDIRA)
-> **Dual-Port Student Organization Management Platform (HIMADIRA)**
+> **Integrated Student Organization Platform (HIMADIRA)**
 - **Problem:** Student associations manage events, finances, inventory loans, recruitment, aspirations, and elections across disconnected spreadsheets and chat threads.
-- **Solution:** Strict dual-port Laravel 13 architecture separating a Filament v5 admin & public portal (`:8000`) from a pure JSON REST API (`:8001`, 56 route definitions) with HTTP 502 fail-closed guards, event-driven queue workers, QR ticketing, and Midtrans / Google Calendar / Brevo / Gemini AI integrations.
+- **Solution:** Modular Laravel 13 platform pairing a Filament v5 management panel and public portal with a dedicated REST API service, event-driven background queues, QR e-ticketing, PEMIRA e-voting, and Google Calendar / Midtrans / Brevo / Gemini AI integrations.
 - **Stack:** Laravel 13, PHP 8.3+, Filament v5, Tailwind CSS v4, SQLite / MySQL, Redis, RabbitMQ.
 
 ---
