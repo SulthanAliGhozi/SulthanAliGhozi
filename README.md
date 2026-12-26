@@ -70,23 +70,23 @@
 <!--START_SECTION:recent_repos-->
 | Repository | Description | Language | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
+| [SIMDIRA](https://github.com/SulthanAliGhozi/SIMDIRA) | Dual-port HIMADIRA student organization management platform (Laravel 13,... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-26 |
 | [LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) | Campus facility helpdesk & repair tracking web app (Laravel, Filament, A... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-26 |
 | [Asessment3-KPL](https://github.com/SulthanAliGhozi/Asessment3-KPL) | Web application security simulation (Red Team vs Blue Team) with PHP, SQ... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-25 |
 | [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-15 |
 | [alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) | Live Demo Website UMKM Resto & Cafe by Ali Tech | `HTML` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-27 |
 | [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern (Laravel 13,... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-26 |
-| [java-pbo-quiz](https://github.com/SulthanAliGhozi/java-pbo-quiz) | Interactive Java OOP quiz web app featuring 45 comprehensive questions, ... | `JavaScript` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-21 |
 <!--END_SECTION:recent_repos-->
 
 ### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/activity.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Recent GitHub Activity
 
 <!--START_SECTION:recent_activity-->
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-merge.svg" width="14" height="14" align="absmiddle" alt="" /> Merged PR `#34` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-merge.svg" width="14" height="14" align="absmiddle" alt="" /> Opened PR `#34` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-merge.svg" width="14" height="14" align="absmiddle" alt="" /> Merged PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-merge.svg" width="14" height="14" align="absmiddle" alt="" /> Opened PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
-- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
-- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-commit.svg" width="14" height="14" align="absmiddle" alt="" /> Pushed **1** commit(s) to [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
 <!--END_SECTION:recent_activity-->
 
 ---
@@ -129,6 +129,6 @@
 <p align="center">
   <i>"Transforming complex real-world logic into clean, scalable software."</i><br/>
   <!--START_SECTION:last_updated-->
-<sub><em>Last synced automatically on <strong>27 Dec 2026, 01:14 WIB</strong></em></sub>
+<sub><em>Last synced automatically on <strong>27 Dec 2026, 01:54 WIB</strong></em></sub>
 <!--END_SECTION:last_updated-->
 </p>
