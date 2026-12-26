@@ -57,6 +57,12 @@
 - **Solution:** Unified platform combining a public portal, staff/owner dashboard, real-time project tracking, and role-guarded client portal inside a single Next.js application.
 - **Stack:** Next.js (App Router, Server Components), TypeScript, Tailwind CSS, MySQL, Server-Side Role Guards.
 
+#### 4. [SIMDIRA](https://github.com/SulthanAliGhozi/SIMDIRA)
+> **Dual-Port Student Organization Management Platform (HIMADIRA)**
+- **Problem:** Student associations manage events, finances, inventory loans, recruitment, aspirations, and elections across disconnected spreadsheets and chat threads.
+- **Solution:** Strict dual-port Laravel 13 architecture separating a Filament v5 admin & public portal (`:8000`) from a pure JSON REST API (`:8001`, 56 route definitions) with HTTP 502 fail-closed guards, event-driven queue workers, QR ticketing, and Midtrans / Google Calendar / Brevo / Gemini AI integrations.
+- **Stack:** Laravel 13, PHP 8.3+, Filament v5, Tailwind CSS v4, SQLite / MySQL, Redis, RabbitMQ.
+
 ---
 
 ### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/clock.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Latest Updated Repositories
