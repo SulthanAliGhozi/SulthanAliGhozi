@@ -284,7 +284,7 @@ def main() -> int:
         readme = replace_section(
             readme,
             "last_updated",
-            f"_Last synced automatically on **{now_wib.strftime('%d %b %Y, %H:%M WIB')}**_",
+            f"<sub><em>Last synced automatically on <strong>{now_wib.strftime('%d %b %Y, %H:%M WIB')}</strong></em></sub>",
         )
         README_PATH.write_text(readme, encoding="utf-8")
 

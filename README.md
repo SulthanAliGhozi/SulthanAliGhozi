@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/banner_v2.png" alt="Sulthan Ali Ghozi Banner" width="100%" style="border-radius: 10px;" />
+  <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/banner-animated.svg" alt="Sulthan Ali Ghozi Animated Banner" width="100%" />
 </div>
 
 <div align="center">
@@ -93,12 +93,12 @@
 
 ### 📊 GitHub Activity & Statistics
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=SulthanAliGhozi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" alt="Sulthan Ali Ghozi's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SulthanAliGhozi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+  <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/metrics.svg" alt="Sulthan Ali Ghozi's GitHub Metrics & 3D Isometric Calendar" width="95%" />
 </div>
 <br/>
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=SulthanAliGhozi&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak Stats" height="165"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SulthanAliGhozi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
 </div>
 <br/>
 <div align="center">
@@ -118,6 +118,6 @@
 <p align="center">
   <i>"Transforming complex real-world logic into clean, scalable software."</i><br/>
   <!--START_SECTION:last_updated-->
-_Last synced automatically on **27 Dec 2026, 00:56 WIB**_
+<sub><em>Last synced automatically on <strong>27 Dec 2026, 00:56 WIB</strong></em></sub>
 <!--END_SECTION:last_updated-->
 </p>
