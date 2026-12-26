@@ -102,7 +102,7 @@
 </div>
 <br/>
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SulthanAliGhozi&theme=tokyo-night&hide_border=true&area=true" alt="Sulthan Ali Ghozi's Contribution Activity Graph" width="95%" />
+  <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/activity-graph.svg" alt="Sulthan Ali Ghozi's Contribution Activity Graph" width="95%" />
 </div>
 <br/>
 <div align="center">

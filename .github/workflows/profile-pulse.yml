@@ -40,7 +40,7 @@ jobs:
           git config user.name "SulthanAliGhozi"
           git config user.email "s.a.ghozi@gmail.com"
           if [ -n "$(git status --porcelain)" ]; then
-            git add README.md activity-log.md
+            git add README.md activity-log.md assets/activity-graph.svg
             git commit -m "chore(profile): sync activity & daily pulse ($(TZ='Asia/Jakarta' date '+%Y-%m-%d'))"
             git push origin main
           else

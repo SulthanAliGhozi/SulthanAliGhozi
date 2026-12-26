@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -14,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 README_PATH = ROOT / "README.md"
 LOG_PATH = ROOT / "activity-log.md"
+GRAPH_PATH = ROOT / "assets" / "activity-graph.svg"
 
 WIB = timezone(timedelta(hours=7))
 
@@ -115,6 +117,134 @@ def update_activity_log(now_wib: datetime, repo_count: int) -> None:
     LOG_PATH.write_text(header + "\n".join(rows) + "\n", encoding="utf-8")
 
 
+def build_activity_graph_svg(username: str, display_name: str, days: list[dict], total_year: int) -> str:
+    w, h = 880, 290
+    pad_l, pad_r, pad_t, pad_b = 58, 34, 68, 52
+    pw = w - pad_l - pad_r
+    ph = h - pad_t - pad_b
+
+    recent = days[-31:] if len(days) > 31 else days
+    counts = [int(d.get("count", 0)) for d in recent]
+    max_c = max(counts) if counts else 1
+    # Nice rounded y-axis top
+    step = max(1, (max_c + 3) // 4)
+    y_max = max(4, step * 4)
+    total_31 = sum(counts)
+
+    n = len(recent)
+    def px(i: int) -> float:
+        return pad_l + (pw * i / max(1, n - 1))
+
+    def py(val: float) -> float:
+        return pad_t + ph - (ph * val / y_max)
+
+    pts = [(px(i), py(c)) for i, c in enumerate(counts)]
+
+    # Smooth Catmull-Rom -> cubic Bezier curve clamped to plot area
+    if len(pts) >= 2:
+        line_d = [f"M {pts[0][0]:.1f},{pts[0][1]:.1f}"]
+        for i in range(len(pts) - 1):
+            p0 = pts[max(0, i - 1)]
+            p1 = pts[i]
+            p2 = pts[i + 1]
+            p3 = pts[min(len(pts) - 1, i + 2)]
+            c1x = p1[0] + (p2[0] - p0[0]) / 6.0
+            c1y = max(pad_t, min(pad_t + ph, p1[1] + (p2[1] - p0[1]) / 6.0))
+            c2x = p2[0] - (p3[0] - p1[0]) / 6.0
+            c2y = max(pad_t, min(pad_t + ph, p2[1] - (p3[1] - p1[1]) / 6.0))
+            line_d.append(f"C {c1x:.1f},{c1y:.1f} {c2x:.1f},{c2y:.1f} {p2[0]:.1f},{p2[1]:.1f}")
+        path_line = " ".join(line_d)
+        path_area = f"{path_line} L {pts[-1][0]:.1f},{pad_t + ph:.1f} L {pts[0][0]:.1f},{pad_t + ph:.1f} Z"
+    else:
+        path_line = ""
+        path_area = ""
+
+    grid_lines = []
+    for tick in range(0, y_max + 1, step):
+        yy = py(tick)
+        grid_lines.append(
+            f'<line x1="{pad_l}" y1="{yy:.1f}" x2="{w - pad_r}" y2="{yy:.1f}" stroke="#2f334d" stroke-width="1" stroke-dasharray="3 4"/>'
+            f'<text x="{pad_l - 12}" y="{yy + 4:.1f}" text-anchor="end" fill="#787c99" font-size="11">{tick}</text>'
+        )
+
+    x_labels = []
+    for i in range(0, n, 5):
+        dstr = recent[i].get("date", "")
+        label = dstr[5:] if len(dstr) >= 10 else dstr
+        x_labels.append(
+            f'<text x="{px(i):.1f}" y="{h - 22}" text-anchor="middle" fill="#787c99" font-size="10.5">{html.escape(label)}</text>'
+        )
+    if n > 1 and (n - 1) % 5 != 0:
+        dstr = recent[-1].get("date", "")
+        label = dstr[5:] if len(dstr) >= 10 else dstr
+        x_labels.append(
+            f'<text x="{px(n - 1):.1f}" y="{h - 22}" text-anchor="middle" fill="#787c99" font-size="10.5">{html.escape(label)}</text>'
+        )
+
+    dots = []
+    for i, (x, y) in enumerate(pts):
+        cnt = counts[i]
+        dstr = recent[i].get("date", "")
+        r = 3.5 if cnt > 0 else 2.2
+        fill = "#bf91f3" if cnt == max_c and cnt > 0 else "#70a5fd"
+        dots.append(
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" stroke="#1a1b27" stroke-width="1.5">'
+            f'<title>{html.escape(dstr)}: {cnt} contribution(s)</title></circle>'
+        )
+
+    title = html.escape(f"{display_name}'s Contribution Graph")
+    subtitle = html.escape(f"Last {len(recent)} days: {total_31} contributions  •  Last year: {total_year} contributions")
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{title}">
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdae"/>
+      <stop offset="55%" stop-color="#70a5fd"/>
+      <stop offset="100%" stop-color="#bf91f3"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="{w}" height="{h}" rx="10" fill="#1a1b27"/>
+  <g font-family="Segoe UI, Inter, Ubuntu, Helvetica, Arial, sans-serif">
+    <text x="{pad_l}" y="30" fill="#70a5fd" font-size="16" font-weight="700">{title}</text>
+    <text x="{pad_l}" y="49" fill="#38bdae" font-size="11.5">{subtitle}</text>
+    <text x="{w - pad_r}" y="30" text-anchor="end" fill="#787c99" font-size="11">@{html.escape(username)}</text>
+    {"".join(grid_lines)}
+    {"".join(x_labels)}
+    <path d="{path_area}" fill="url(#areaGrad)"/>
+    <path d="{path_line}" fill="none" stroke="url(#lineGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    {"".join(dots)}
+  </g>
+</svg>
+"""
+
+
+def update_activity_graph(username: str, display_name: str, now_wib: datetime) -> None:
+    try:
+        data = fetch_json(
+            f"https://github-contributions-api.jogruber.de/v4/{username}?y=last",
+            None,
+        )
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+        print(f"Warning: contribution graph API failed ({exc}); keeping previous SVG.")
+        return
+
+    if not isinstance(data, dict):
+        return
+    contributions = data.get("contributions") or []
+    today_str = now_wib.strftime("%Y-%m-%d")
+    filtered = [d for d in contributions if isinstance(d, dict) and d.get("date", "") <= today_str]
+    if not filtered:
+        return
+    total_year = int((data.get("total") or {}).get("lastYear", sum(int(d.get("count", 0)) for d in filtered)))
+    svg = build_activity_graph_svg(username, display_name, filtered, total_year)
+    GRAPH_PATH.parent.mkdir(parents=True, exist_ok=True)
+    GRAPH_PATH.write_text(svg, encoding="utf-8")
+
+
 def main() -> int:
     username = os.environ.get("GITHUB_USERNAME", "SulthanAliGhozi")
     token = os.environ.get("GITHUB_TOKEN")
@@ -123,11 +253,13 @@ def main() -> int:
     repos: list[dict] = []
     events: list[dict] = []
     public_repo_count = 0
+    display_name = "Sulthan Ali Ghozi"
 
     try:
         user_data = fetch_json(f"https://api.github.com/users/{username}", token)
         if isinstance(user_data, dict):
             public_repo_count = int(user_data.get("public_repos", 0))
+            display_name = user_data.get("name") or display_name
         repos_data = fetch_json(
             f"https://api.github.com/users/{username}/repos?sort=pushed&per_page=15&type=owner",
             token,
@@ -156,6 +288,7 @@ def main() -> int:
         )
         README_PATH.write_text(readme, encoding="utf-8")
 
+    update_activity_graph(username, display_name, now_wib)
     update_activity_log(now_wib, public_repo_count or len(repos))
     return 0
 

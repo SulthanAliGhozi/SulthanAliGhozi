@@ -33,7 +33,9 @@ jobs:
 
       - name: Push generated SVGs to output branch
         run: |
-          cd dist
+          mkdir -p "$RUNNER_TEMP/snake-out"
+          cp dist/*.svg "$RUNNER_TEMP/snake-out/"
+          cd "$RUNNER_TEMP/snake-out"
           git init -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
