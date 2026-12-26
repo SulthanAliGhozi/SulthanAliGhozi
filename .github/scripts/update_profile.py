@@ -16,6 +16,11 @@ ROOT = Path(__file__).resolve().parents[2]
 README_PATH = ROOT / "README.md"
 LOG_PATH = ROOT / "activity-log.md"
 GRAPH_PATH = ROOT / "assets" / "activity-graph.svg"
+ICON_BASE = "https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons"
+
+
+def icon(name: str, size: int = 14) -> str:
+    return f'<img src="{ICON_BASE}/{name}.svg" width="{size}" height="{size}" align="absmiddle" alt="" />'
 
 WIB = timezone(timedelta(hours=7))
 
@@ -59,7 +64,7 @@ def format_repos_table(repos: list[dict], username: str) -> str:
         lang = repo.get("language") or "—"
         stars = repo.get("stargazers_count", 0)
         pushed_raw = (repo.get("pushed_at") or "")[:10]
-        rows.append(f"| [{name}]({html_url}) | {desc} | `{lang}` | {stars} | {pushed_raw} |")
+        rows.append(f"| [{name}]({html_url}) | {desc} | `{lang}` | {icon('star', 13)} {stars} | {pushed_raw} |")
         shown += 1
         if shown >= 6:
             break
@@ -79,26 +84,26 @@ def format_events(events: list[dict]) -> str:
 
         if ev_type == "PushEvent":
             count = len(payload.get("commits", [])) or payload.get("size", 1)
-            lines.append(f"- `PUSH` Pushed **{count}** commit(s) to [{repo_name}]({repo_url}) `{date_str}`")
+            lines.append(f"- {icon('git-commit')} Pushed **{count}** commit(s) to [{repo_name}]({repo_url}) `{date_str}`")
         elif ev_type == "CreateEvent":
             ref_type = payload.get("ref_type", "repository")
-            lines.append(f"- `NEW` Created {ref_type} in [{repo_name}]({repo_url}) `{date_str}`")
+            lines.append(f"- {icon('git-branch')} Created {ref_type} in [{repo_name}]({repo_url}) `{date_str}`")
         elif ev_type == "PullRequestEvent":
             action = payload.get("action", "updated")
             num = payload.get("number", "")
-            lines.append(f"- `PR` {action.capitalize()} PR `#{num}` in [{repo_name}]({repo_url}) `{date_str}`")
+            lines.append(f"- {icon('git-merge')} {action.capitalize()} PR `#{num}` in [{repo_name}]({repo_url}) `{date_str}`")
         elif ev_type == "IssuesEvent":
             action = payload.get("action", "updated")
             num = payload.get("issue", {}).get("number", "")
-            lines.append(f"- `ISSUE` {action.capitalize()} issue `#{num}` in [{repo_name}]({repo_url}) `{date_str}`")
+            lines.append(f"- {icon('circle-dot')} {action.capitalize()} issue `#{num}` in [{repo_name}]({repo_url}) `{date_str}`")
         elif ev_type == "ReleaseEvent":
             tag = payload.get("release", {}).get("tag_name", "")
-            lines.append(f"- `RELEASE` Published release `{tag}` in [{repo_name}]({repo_url}) `{date_str}`")
+            lines.append(f"- {icon('tag')} Published release `{tag}` in [{repo_name}]({repo_url}) `{date_str}`")
 
         if len(lines) >= 6:
             break
 
-    return "\n".join(lines) if lines else "- Building & maintaining fullstack web applications."
+    return "\n".join(lines) if lines else f"- {icon('code')} Building & maintaining fullstack web applications."
 
 
 def update_activity_log(now_wib: datetime, repo_count: int) -> None:

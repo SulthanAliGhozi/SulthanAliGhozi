@@ -17,15 +17,15 @@
 
 ---
 
-### About Me
-- **Education:** Software Engineering Student at **Telkom University** (D3 Rekayasa Perangkat Lunak Aplikasi).
-- **Domain Focus:** Fullstack Software Engineering, Web Architecture, and RESTful API Design.
-- **Career Goal:** Aspiring to become a **Senior Fullstack Developer**, architecting resilient and high-impact digital systems.
-- **Current Focus:** Deepening knowledge in Clean Architecture, modern web frameworks, database optimization, and scalable backend services.
+### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/user.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;About Me
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/graduation.svg" width="15" height="15" align="absmiddle" alt="" /> **Education:** Software Engineering Student at **Telkom University** (D3 Rekayasa Perangkat Lunak Aplikasi).
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/code.svg" width="15" height="15" align="absmiddle" alt="" /> **Domain Focus:** Fullstack Software Engineering, Web Architecture, and RESTful API Design.
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/target.svg" width="15" height="15" align="absmiddle" alt="" /> **Career Goal:** Aspiring to become a **Senior Fullstack Developer**, architecting resilient and high-impact digital systems.
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/zap.svg" width="15" height="15" align="absmiddle" alt="" /> **Current Focus:** Deepening knowledge in Clean Architecture, modern web frameworks, database optimization, and scalable backend services.
 
 ---
 
-### Tech Stack
+### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/layers.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Tech Stack
 
 <div align="center">
   <p><strong>Frontend &amp; Backend</strong></p>
@@ -37,7 +37,7 @@
 
 ---
 
-### Featured Repositories
+### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/folder.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Featured Repositories
 
 #### 1. [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel)
 > **Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern**
@@ -59,40 +59,40 @@
 
 ---
 
-### Latest Updated Repositories
+### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/clock.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Latest Updated Repositories
 
 <!--START_SECTION:recent_repos-->
 | Repository | Description | Language | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
-| [LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) | Active software engineering project | `PHP` | 0 | 2026-12-26 |
-| [Asessment3-KPL](https://github.com/SulthanAliGhozi/Asessment3-KPL) | Active software engineering project | `PHP` | 0 | 2026-12-25 |
-| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | 0 | 2026-12-15 |
-| [alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) | Live Demo Website UMKM Resto & Cafe by Ali Tech | `HTML` | 0 | 2026-11-27 |
-| [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern (Laravel 13,... | `PHP` | 0 | 2026-11-26 |
-| [java-pbo-quiz](https://github.com/SulthanAliGhozi/java-pbo-quiz) | Active software engineering project | `JavaScript` | 0 | 2026-11-21 |
+| [LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) | Active software engineering project | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-26 |
+| [Asessment3-KPL](https://github.com/SulthanAliGhozi/Asessment3-KPL) | Active software engineering project | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-25 |
+| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-15 |
+| [alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) | Live Demo Website UMKM Resto & Cafe by Ali Tech | `HTML` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-27 |
+| [KontrakanKu-Laravel](https://github.com/SulthanAliGhozi/KontrakanKu-Laravel) | Sistem Manajemen Rumah Kontrakan Bersama & Finansial Modern (Laravel 13,... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-26 |
+| [java-pbo-quiz](https://github.com/SulthanAliGhozi/java-pbo-quiz) | Active software engineering project | `JavaScript` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-21 |
 <!--END_SECTION:recent_repos-->
 
-### Recent GitHub Activity
+### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/activity.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Recent GitHub Activity
 
 <!--START_SECTION:recent_activity-->
-- `PR` Merged PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
-- `PR` Opened PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
-- `NEW` Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
-- `NEW` Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
-- `NEW` Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
-- `PUSH` Pushed **1** commit(s) to [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-merge.svg" width="14" height="14" align="absmiddle" alt="" /> Merged PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-merge.svg" width="14" height="14" align="absmiddle" alt="" /> Opened PR `#33` in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-commit.svg" width="14" height="14" align="absmiddle" alt="" /> Pushed **1** commit(s) to [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-25`
 <!--END_SECTION:recent_activity-->
 
 ---
 
-### Connect With Me
-- **LinkedIn:** [Sulthan Ali Ghozi](https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395)
-- **Instagram:** [@slthn_ali_g](https://www.instagram.com/slthn_ali_g)
-- **Email:** [s.a.ghozi@gmail.com](mailto:s.a.ghozi@gmail.com)
+### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/mail.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Connect With Me
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/linkedin.svg" width="14" height="14" align="absmiddle" alt="" /> **LinkedIn:** [Sulthan Ali Ghozi](https://www.linkedin.com/in/sulthan-ali-ghozi-514a30395)
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/instagram.svg" width="14" height="14" align="absmiddle" alt="" /> **Instagram:** [@slthn_ali_g](https://www.instagram.com/slthn_ali_g)
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/mail.svg" width="14" height="14" align="absmiddle" alt="" /> **Email:** [s.a.ghozi@gmail.com](mailto:s.a.ghozi@gmail.com)
 
 ---
 
-### GitHub Activity & Statistics
+### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/chart.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;GitHub Activity & Statistics
 <div align="center">
   <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/metrics.svg" alt="Sulthan Ali Ghozi's GitHub Metrics & 3D Isometric Calendar" width="95%" />
 </div>
