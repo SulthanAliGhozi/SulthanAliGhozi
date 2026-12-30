@@ -70,23 +70,23 @@
 <!--START_SECTION:recent_repos-->
 | Repository | Description | Language | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
+| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-29 |
 | [LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) | Campus facility helpdesk & repair tracking web app (Laravel, Filament, A... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-26 |
 | [sulthanalighozi.github.io](https://github.com/SulthanAliGhozi/sulthanalighozi.github.io) | Active software engineering project | `JavaScript` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-26 |
 | [SIMDIRA](https://github.com/SulthanAliGhozi/SIMDIRA) | Integrated student organization platform for HIMADIRA — events, finances... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-26 |
 | [Asessment3-KPL](https://github.com/SulthanAliGhozi/Asessment3-KPL) | Web application security simulation (Red Team vs Blue Team) with PHP, SQ... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-25 |
-| [Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) | Sistem Informasi Pengecekan Pajak Kendaraan Terpadu berbasis Laravel OOP... | `PHP` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-12-15 |
 | [alii-tech-demo](https://github.com/SulthanAliGhozi/alii-tech-demo) | Live Demo Website UMKM Resto & Cafe by Ali Tech | `HTML` | <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/star.svg" width="13" height="13" align="absmiddle" alt="" /> 0 | 2026-11-27 |
 <!--END_SECTION:recent_repos-->
 
 ### <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/activity.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Recent GitHub Activity
 
 <!--START_SECTION:recent_activity-->
+- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-commit.svg" width="14" height="14" align="absmiddle" alt="" /> Pushed **1** commit(s) to [SulthanAliGhozi/Pajak.In](https://github.com/SulthanAliGhozi/Pajak.In) `2026-12-29`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-commit.svg" width="14" height="14" align="absmiddle" alt="" /> Pushed **1** commit(s) to [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-commit.svg" width="14" height="14" align="absmiddle" alt="" /> Pushed **1** commit(s) to [SulthanAliGhozi/SulthanAliGhozi](https://github.com/SulthanAliGhozi/SulthanAliGhozi) `2026-12-26`
 - <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/SIMDIRA](https://github.com/SulthanAliGhozi/SIMDIRA) `2026-12-26`
-- <img src="https://raw.githubusercontent.com/SulthanAliGhozi/SulthanAliGhozi/main/assets/icons/git-branch.svg" width="14" height="14" align="absmiddle" alt="" /> Created branch in [SulthanAliGhozi/LaporFasilitas](https://github.com/SulthanAliGhozi/LaporFasilitas) `2026-12-26`
 <!--END_SECTION:recent_activity-->
 
 ---
@@ -129,6 +129,6 @@
 <p align="center">
   <i>"Transforming complex real-world logic into clean, scalable software."</i><br/>
   <!--START_SECTION:last_updated-->
-<sub><em>Last synced automatically on <strong>29 Dec 2026, 12:56 WIB</strong></em></sub>
+<sub><em>Last synced automatically on <strong>30 Dec 2026, 11:57 WIB</strong></em></sub>
 <!--END_SECTION:last_updated-->
 </p>
